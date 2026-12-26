@@ -1,0 +1,27 @@
+{
+  "name": "ブンショウヒョウ｜校務分掌表と一人ずつの負担",
+  "short_name": "ブンショウヒョウ",
+  "description": "先生：氏名・教科・担任（学級）・週の授業時数・部活（主/副）・メモ（育休明け・初任など配慮）。分掌：部（教務部・生徒指導部・進路指導部・保健部・研修部など）の下に係、係ごとに重さ1〜3と、主任/担当の人数。割り当て：係ごとに先生をえらぶ（主",
+  "id": "/bunshou-hyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
